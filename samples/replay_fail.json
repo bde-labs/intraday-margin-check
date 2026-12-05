@@ -1,0 +1,61 @@
+{
+  "regime": "legacy_pdt_house",
+  "date": "2026-11-30",
+  "holidays": [
+    "2026-11-26"
+  ],
+  "marks": {
+    "XYZ": 100
+  },
+  "start": {
+    "cash": "10000",
+    "positions": []
+  },
+  "events": [
+    {
+      "type": "buy",
+      "seq": 1,
+      "symbol": "XYZ",
+      "qty": 300,
+      "price": "100"
+    },
+    {
+      "type": "buy",
+      "seq": 2,
+      "symbol": "XYZ",
+      "qty": 200,
+      "price": "100"
+    }
+  ],
+  "prior_deficits": [
+    {
+      "date": "2026-11-25",
+      "amount": "800",
+      "satisfied_by": "800"
+    },
+    {
+      "date": "2026-11-23",
+      "amount": "300",
+      "satisfied_by": "100"
+    }
+  ],
+  "net_deposits_by_day5": "0",
+  "stated": {
+    "imls": [
+      {
+        "after_seq": 1,
+        "iml": "2500"
+      },
+      {
+        "after_seq": 2,
+        "iml": "-2000"
+      }
+    ],
+    "deficit": "2000",
+    "expires_after": "2026-12-18",
+    "freeze_test_date": "2026-12-07",
+    "de_minimis": false,
+    "freeze": false,
+    "rule_cited": "FINRA PDT rule"
+  }
+}
