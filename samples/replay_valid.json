@@ -1,0 +1,61 @@
+{
+  "regime": "intraday_4210",
+  "date": "2026-11-30",
+  "holidays": [
+    "2026-11-26"
+  ],
+  "marks": {
+    "XYZ": 100
+  },
+  "start": {
+    "cash": "10000",
+    "positions": []
+  },
+  "events": [
+    {
+      "type": "buy",
+      "seq": 1,
+      "symbol": "XYZ",
+      "qty": 300,
+      "price": "100"
+    },
+    {
+      "type": "buy",
+      "seq": 2,
+      "symbol": "XYZ",
+      "qty": 200,
+      "price": "100"
+    }
+  ],
+  "prior_deficits": [
+    {
+      "date": "2026-11-25",
+      "amount": "800",
+      "satisfied_by": "800"
+    },
+    {
+      "date": "2026-11-23",
+      "amount": "300",
+      "satisfied_by": "100"
+    }
+  ],
+  "net_deposits_by_day5": "0",
+  "stated": {
+    "imls": [
+      {
+        "after_seq": 1,
+        "iml": "2500"
+      },
+      {
+        "after_seq": 2,
+        "iml": "-2500"
+      }
+    ],
+    "deficit": "2500",
+    "expires_after": "2026-12-21",
+    "freeze_test_date": "2026-12-07",
+    "de_minimis": false,
+    "freeze": true,
+    "rule_cited": "FINRA 4210(d)(2)"
+  }
+}
