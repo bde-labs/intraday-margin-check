@@ -1,0 +1,47 @@
+{
+  "regime": "intraday_4210",
+  "date": "2026-11-30",
+  "marks": {
+    "ABC": 8,
+    "XYZ": 100
+  },
+  "start": {
+    "cash": "50000",
+    "positions": [
+      {
+        "symbol": "ABC",
+        "qty": -1000
+      },
+      {
+        "symbol": "C105",
+        "underlying": "XYZ",
+        "kind": "call",
+        "strike": 105,
+        "expiry": "2026-12-18",
+        "qty": -1,
+        "premium": "1.50",
+        "style": "american",
+        "listed": true
+      }
+    ]
+  },
+  "events": [
+    {
+      "type": "buy",
+      "seq": 1,
+      "symbol": "XYZ",
+      "qty": 100,
+      "price": "100.00"
+    },
+    {
+      "type": "deposit",
+      "seq": 2,
+      "amount": "1000"
+    }
+  ],
+  "stated": {
+    "requirement": "7500.00",
+    "option_requirement": "1650.00",
+    "rule_cited": "FINRA 4210(f)(2)"
+  }
+}

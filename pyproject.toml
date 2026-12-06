@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "intraday-margin-check"
+version = "0.1.0"
+description = "Recheck one account-day of margin arithmetic against the FINRA Rule 4210 minimums."
+readme = "README.md"
+requires-python = ">=3.9"
+license = {text = "MIT"}
+keywords = ["finra", "margin", "rule-4210", "brokerage", "json", "cli"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Software Development :: Quality Assurance",
+]
+dependencies = []
+
+[project.scripts]
+intraday-margin-check = "intraday_margin_check.cli:main_cli"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/intraday-margin-check"
+Repository = "https://github.com/bde-labs/intraday-margin-check"
+Issues = "https://github.com/bde-labs/intraday-margin-check/issues"
+
+[tool.setuptools.packages.find]
+include = ["intraday_margin_check*"]
